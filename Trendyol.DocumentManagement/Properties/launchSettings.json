@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "Trendyol.DocumentManagement": {
+      "commandName": "Project",
+      "commandLineArgs": "input.txt output.txt\r\n"
+    }
+  }
+}

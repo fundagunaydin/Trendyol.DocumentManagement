@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Trendyol.DocumentManagement/1.0.0": {
+        "runtime": {
+          "Trendyol.DocumentManagement.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Trendyol.DocumentManagement/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
